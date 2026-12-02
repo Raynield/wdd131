@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workshops &amp; Registration | Caribe Rhythm Hub</title>
+    <meta name="description" content="Register for Afro-Caribbean percussion workshops on bongos, tambora, guira, and congas and view confirmation details.">
+    <meta name="author" content="Rayniel Elias Druyard Rojas">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/base.css">
+    <script src="scripts/main.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <a href="index.html" class="brand-link">
+                <svg width="36" height="36" viewBox="0 0 48 48" aria-hidden="true">
+                    <circle cx="24" cy="24" r="22" fill="#FAF6F0"/>
+                    <rect x="15" y="14" width="18" height="20" rx="3" fill="#A63A1E"/>
+                    <ellipse cx="24" cy="14" rx="9" ry="3.5" fill="#1E2D2F"/>
+                </svg>
+                <span>Caribe Rhythm Hub</span>
+            </a>
+            <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+            <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation">
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="instruments.html">Instruments</a></li>
+                    <li><a href="workshops.html" class="active">Workshops</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="section-block form-card">
+            <p class="eyebrow">Hands-On Sessions</p>
+            <h1>Percussion Workshop Registration</h1>
+            <p class="section-intro">Reserve a spot for upcoming rhythm and skin-tuning sessions. Fields marked with <span class="required-star">*</span> are required.</p>
+
+            <form method="get" action="workshops.html" id="workshop-form" class="workshop-form">
+                <div class="form-field">
+                    <label for="participant-name">Full Name <span class="required-star">*</span></label>
+                    <input type="text" id="participant-name" name="participantName" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="participant-email">Email Address <span class="required-star">*</span></label>
+                    <input type="email" id="participant-email" name="participantEmail" placeholder="you@example.com" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="workshop-track">Primary Workshop Track <span class="required-star">*</span></label>
+                    <select id="workshop-track" name="workshopTrack" required>
+                        <option value="" disabled selected>Select a Workshop ...</option>
+                        <option value="salsa-bongos">Salsa Bongo &amp; Campana Foundations</option>
+                        <option value="merengue-tambora">Dominican Tambora &amp; Guira Groove</option>
+                        <option value="congas-tumbao">Conga Tumbao &amp; Skin Head Care</option>
+                    </select>
+                </div>
+
+                <fieldset class="form-field">
+                    <legend>Experience Level <span class="required-star">*</span></legend>
+                    <div class="radio-group">
+                        <label class="radio-option" for="level-beginner">
+                            <input type="radio" id="level-beginner" name="experienceLevel" value="Beginner" required>
+                            <span>Beginner</span>
+                        </label>
+                        <label class="radio-option" for="level-intermediate">
+                            <input type="radio" id="level-intermediate" name="experienceLevel" value="Intermediate" required>
+                            <span>Intermediate</span>
+                        </label>
+                        <label class="radio-option" for="level-advanced">
+                            <input type="radio" id="level-advanced" name="experienceLevel" value="Advanced" required>
+                            <span>Advanced</span>
+                        </label>
+                    </div>
+                </fieldset>
+
+                <div class="form-field">
+                    <label for="session-date">Preferred Session Date <span class="required-star">*</span></label>
+                    <input type="date" id="session-date" name="sessionDate" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="session-notes">Questions or Specific Rhythms (Optional)</label>
+                    <textarea id="session-notes" name="sessionNotes" rows="4" placeholder="Share any rhythm patterns or tuning questions you want covered..."></textarea>
+                </div>
+
+                <div>
+                    <button type="submit" class="btn">Confirm Registration</button>
+                </div>
+            </form>
+
+            <div id="workshop-confirmation" class="status-banner" aria-live="polite" hidden></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="copyright-year"></span> | Rayniel Elias Druyard Rojas | Santo Domingo, Dominican Republic</p>
+        <p><span id="last-modified"></span> | <a href="references.html">References</a> | <a href="siteplan.html">Site Plan</a></p>
+    </footer>
+</body>
+</html>
